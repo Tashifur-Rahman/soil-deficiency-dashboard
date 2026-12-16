@@ -1,0 +1,95 @@
+{
+  "nutrients": [
+    "P",
+    "K",
+    "S",
+    "Zn",
+    "B"
+  ],
+  "soil_props": [
+    "pH",
+    "EC",
+    "OC"
+  ],
+  "cheap_features": [
+    "pH",
+    "EC",
+    "OC",
+    "P",
+    "K"
+  ],
+  "targets": [
+    "S",
+    "Zn",
+    "B"
+  ],
+  "limits": {
+    "S": 10,
+    "Zn": 0.6,
+    "B": 0.58,
+    "P": 23,
+    "K": 145,
+    "OC": 0.5
+  },
+  "units": {
+    "N": "kg/ha",
+    "P": "kg/ha",
+    "K": "kg/ha",
+    "OC": "%"
+  },
+  "best_model": "Random Forest",
+  "k": 6,
+  "cluster_names": {
+    "0": "Balanced / mixed",
+    "1": "Low K + S + B",
+    "2": "Balanced / mixed",
+    "3": "Low K",
+    "4": "Balanced / mixed",
+    "5": "Low S + Zn"
+  },
+  "feature_ranges": {
+    "pH": [
+      4.6,
+      8.9,
+      6.9
+    ],
+    "EC": [
+      0.02,
+      1.55,
+      0.16
+    ],
+    "OC": [
+      0.09,
+      1.45,
+      0.48
+    ],
+    "P": [
+      0.2,
+      78.2,
+      6.7
+    ],
+    "K": [
+      13.0,
+      479.0,
+      91.0
+    ]
+  },
+  "metrics": {
+    "F1": {
+      "S": 0.724,
+      "Zn": 0.622,
+      "B": 0.752
+    },
+    "ROC-AUC": {
+      "S": 0.806,
+      "Zn": 0.754,
+      "B": 0.763
+    },
+    "Balanced acc": {
+      "S": 0.726,
+      "Zn": 0.681,
+      "B": 0.686
+    }
+  },
+  "n_samples": 92818
+}
